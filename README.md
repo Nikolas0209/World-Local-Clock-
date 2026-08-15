@@ -31,8 +31,7 @@ npm install
 3. Start the development server:
 npm run dev
 
-4. Open the app in your browser:
-http://localhost:5173/
+4. Open the app in your browser
 
 
 ## Screenshots
